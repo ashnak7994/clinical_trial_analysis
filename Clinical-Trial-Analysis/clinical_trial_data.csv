@@ -1,0 +1,11 @@
+patient_id,age,gender,bp,cholesterol,dosage_mg,treatment_group,side_effects,treatment_success,improvement_score
+1,45,Female,128,210,100,B,No,1,12.5
+2,62,Male,145,240,150,A,Yes,0,5.2
+3,33,Female,120,180,100,B,No,1,14.8
+4,71,Male,160,220,200,C,Yes,0,4.1
+5,29,Female,115,170,50,A,No,1,16.8
+6,54,Male,135,195,150,B,No,1,11.0
+7,40,Female,130,205,100,B,No,1,12.2
+8,68,Male,150,230,200,C,Yes,0,3.8
+9,50,Female,140,210,150,A,No,1,9.9
+10,36,Male,125,185,100,B,No,1,13.6
